@@ -1,0 +1,8 @@
+venv/
+data/
+__pycache__/
+*.pkl
+.ipynb_checkpoints/
+.DS_Store
+.pytest_cache/
+.vscode/
